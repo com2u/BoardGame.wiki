@@ -74,4 +74,7 @@ It should be possible to load a background image, component image and component.
         },
         "rotation": 0
       }
-    },
+    }
+...
+ ]
+}
