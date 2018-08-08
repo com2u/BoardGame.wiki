@@ -20,3 +20,58 @@ A reset" button - moves all "piece" items with same "category" as stack to the l
 A "shuffle" button - randomizes "z" coordinate for all "piece" items with same "category" 
 On the bottom of the web site add a button “Undo”. This button should undo the last user operation. For the undo operation is a stack of the history. By pressing undo several times the game goes several steps backwards. 
 It should be possible to load a background image, component image and component.json file to create a new game.
+
+"sprites": {
+	"tiles_container": {
+      "x": 459,
+      "y": 219,
+      "width": 101,
+      "height": 101
+    },
+    "back": {
+      "x": 0,
+      "y": 240,
+      "width": 80,
+      "height": 80
+    },
+	"tile1": {
+      "x": 0,
+      "y": 0,
+      "width": 80,
+      "height": 80
+    },
+...
+"components": [
+    {
+      "type": "container",
+      "category": "tile",
+      "name": "Tiles Container",
+      "location": {
+        "position": {
+          "x": 50,
+          "y": 50,
+          "z": 0
+        },
+        "rotation": 0
+      },
+      "backgroundSprite": "tiles_container"
+    },
+	
+	{
+      "type": "piece",
+      "category": null,
+      "name": "Player1.1",
+      "sides": [
+        "back",
+		"tile1"
+	   ],
+      "currentSide": 0,
+      "location": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": 0
+      }
+    },
